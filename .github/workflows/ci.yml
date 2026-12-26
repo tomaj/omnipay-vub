@@ -39,7 +39,7 @@ jobs:
         persist-credentials: false
 
     - name: Setup PHP
-      uses: shivammathur/setup-php@e8d43d139fbfbe401c32ef3a3a32e14075f20122 # main after 2.40.0 (PHP 8.6 stable)
+      uses: shivammathur/setup-php@03f1790a3e1665de6b6f61cf3d7c08852bad595a # main after 2.40.0 (PHP 8.6 stable)
       with:
         php-version: ${{ matrix.php }}
         coverage: ${{ matrix.php == '8.6' && matrix.dependency-version == '' && 'xdebug' || 'none' }}
@@ -110,7 +110,7 @@ jobs:
         persist-credentials: false
 
     - name: Setup PHP
-      uses: shivammathur/setup-php@e8d43d139fbfbe401c32ef3a3a32e14075f20122 # main after 2.40.0 (PHP 8.6 stable)
+      uses: shivammathur/setup-php@03f1790a3e1665de6b6f61cf3d7c08852bad595a # main after 2.40.0 (PHP 8.6 stable)
       with:
         php-version: '8.4'
         coverage: none
@@ -132,7 +132,7 @@ jobs:
         persist-credentials: false
 
     - name: Setup PHP
-      uses: shivammathur/setup-php@e8d43d139fbfbe401c32ef3a3a32e14075f20122 # main after 2.40.0 (PHP 8.6 stable)
+      uses: shivammathur/setup-php@03f1790a3e1665de6b6f61cf3d7c08852bad595a # main after 2.40.0 (PHP 8.6 stable)
       with:
         php-version: '8.4'
         coverage: none
@@ -154,7 +154,7 @@ jobs:
         persist-credentials: false
 
     - name: Setup PHP
-      uses: shivammathur/setup-php@e8d43d139fbfbe401c32ef3a3a32e14075f20122 # main after 2.40.0 (PHP 8.6 stable)
+      uses: shivammathur/setup-php@03f1790a3e1665de6b6f61cf3d7c08852bad595a # main after 2.40.0 (PHP 8.6 stable)
       with:
         php-version: '8.4'
         coverage: none
@@ -176,7 +176,7 @@ jobs:
         persist-credentials: false
 
     - name: Setup PHP
-      uses: shivammathur/setup-php@e8d43d139fbfbe401c32ef3a3a32e14075f20122 # main after 2.40.0 (PHP 8.6 stable)
+      uses: shivammathur/setup-php@03f1790a3e1665de6b6f61cf3d7c08852bad595a # main after 2.40.0 (PHP 8.6 stable)
       with:
         php-version: '8.4'
         coverage: none
@@ -198,7 +198,7 @@ jobs:
         persist-credentials: false
 
     - name: Setup PHP
-      uses: shivammathur/setup-php@e8d43d139fbfbe401c32ef3a3a32e14075f20122 # main after 2.40.0 (PHP 8.6 stable)
+      uses: shivammathur/setup-php@03f1790a3e1665de6b6f61cf3d7c08852bad595a # main after 2.40.0 (PHP 8.6 stable)
       with:
         php-version: '8.6'
         coverage: xdebug
